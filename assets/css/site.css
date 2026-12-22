@@ -1,0 +1,495 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Sampled from Concept 2B Portfolio.png */
+  --color-ivory: #faf8f4;
+  --color-navy: #000c24;
+  --color-sapphire: #0033f1;
+  --color-rule: #d5dce4;
+  --color-placeholder: #edeae8;
+  --color-placeholder-text: #2d3a4a;
+  --content-width: 1050px;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 2.5rem;
+  --space-6: 3rem;
+  --space-7: 3.5rem;
+  --space-8: 4rem;
+  --space-9: 4.5rem;
+  --space-10: 5rem;
+  --page-gutter: var(--space-3);
+  --space-section: var(--space-9);
+  --space-heading: var(--space-3);
+  --space-hero-title: var(--space-2);
+  --space-hero-intro: var(--space-3);
+  --space-hero-actions: var(--space-4);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: var(--space-2);
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-navy);
+  font-family: Inter, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+.wordmark {
+  font-family: Manrope, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0 0 var(--space-hero-title);
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 var(--space-heading);
+  font-size: 1.75rem;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--color-sapphire);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--color-sapphire);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: -3rem;
+  z-index: 10;
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-ivory);
+  color: var(--color-navy);
+}
+
+.skip-link:focus {
+  top: var(--space-2);
+}
+
+.site-header,
+main {
+  width: min(100% - (var(--page-gutter) * 2), var(--content-width));
+  margin-inline: auto;
+}
+
+.site-header {
+  padding-top: var(--space-3);
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--space-6);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.wordmark {
+  color: var(--color-navy);
+  font-size: 1.05rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.site-nav summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-sapphire);
+  color: var(--color-sapphire);
+  font-size: 0.9rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.site-nav summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-nav summary::after {
+  content: "";
+  width: 0.85rem;
+  height: 0.55rem;
+  border-top: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  box-shadow: inset 0 0.22rem 0 currentColor;
+}
+
+.site-nav ul {
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding: var(--space-1) 0;
+  color: var(--color-navy);
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--color-sapphire);
+  text-decoration: underline;
+}
+
+main {
+  padding: var(--space-6) 0 var(--space-10);
+}
+
+.hero {
+  overflow: hidden;
+}
+
+.hero-portrait {
+  float: right;
+  width: 13.75rem;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin: -4.75rem 0 var(--space-2) var(--space-4);
+  background: var(--color-placeholder);
+  object-fit: cover;
+}
+
+.role {
+  margin: 0 0 var(--space-hero-intro);
+  font-family: Manrope, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.intro {
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-hero-actions);
+}
+
+.hero-actions a {
+  font-weight: 500;
+}
+
+.hero-actions a::after {
+  content: " →";
+  text-decoration: none;
+}
+
+.section {
+  padding: var(--space-section) 0 0;
+}
+
+.capability-list,
+.experience-list,
+.perspective-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.capability-list li {
+  padding: var(--space-2) 0;
+}
+
+.capability-list li + li {
+  border-top: 1px solid var(--color-rule);
+}
+
+.perspectives-heading {
+  margin: 0 0 var(--space-2);
+  font-family: Manrope, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.perspectives-intro {
+  margin: 0 0 var(--space-4);
+}
+
+.perspective-list li + li {
+  margin-top: var(--space-5);
+}
+
+.perspective-list h4 {
+  margin: 0 0 var(--space-2);
+  font-family: Manrope, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.perspective-summary {
+  margin: 0 0 var(--space-2);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.perspective-list p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.experience-intro {
+  margin: 0 0 var(--space-4);
+}
+
+.experience-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.experience-list h3 {
+  margin: 0 0 var(--space-2);
+  font-family: Manrope, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.experience-summary {
+  margin: 0 0 var(--space-2);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.experience-list p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.closing {
+  margin-top: var(--space-section);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-rule);
+}
+
+.closing .section {
+  padding-top: 0;
+}
+
+.closing #contact {
+  padding-top: var(--space-6);
+}
+
+.credentials-intro {
+  margin: 0 0 var(--space-4);
+}
+
+#credentials h3 {
+  margin: var(--space-4) 0 var(--space-2);
+  font-family: Manrope, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.credentials-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credentials-list li + li {
+  margin-top: var(--space-2);
+}
+
+.credentials-list strong {
+  font-weight: 600;
+}
+
+.contact-label {
+  margin: 0;
+}
+
+@media (min-width: 721px) {
+  h1 {
+    font-size: 3.25rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  .role {
+    font-size: 1.75rem;
+  }
+
+  .intro {
+    font-size: 1.25rem;
+    line-height: 1.65;
+  }
+
+  .site-nav {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .site-nav summary {
+    display: none;
+  }
+
+  .site-nav > nav,
+  .site-nav:not([open]) > nav {
+    display: block;
+  }
+
+  .site-nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--space-3);
+    margin: 0;
+  }
+
+  .site-nav a {
+    padding: 0;
+    font-size: 0.92rem;
+    line-height: 1;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --page-gutter: var(--space-2);
+    --space-section: var(--space-6);
+    --space-heading: var(--space-2);
+    --space-hero-intro: var(--space-2);
+    --space-hero-actions: var(--space-3);
+  }
+
+  main {
+    padding-top: var(--space-4);
+    padding-bottom: var(--space-8);
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    order: 1;
+  }
+
+  .hero .role {
+    order: 2;
+  }
+
+  .hero .intro {
+    order: 3;
+  }
+
+  .hero .hero-actions {
+    order: 4;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .hero-portrait {
+    order: 5;
+    float: none;
+    width: 8.5rem;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    margin: var(--space-4) 0 0;
+  }
+
+  .closing {
+    padding-top: var(--space-5);
+  }
+
+  .closing #contact {
+    padding-top: var(--space-5);
+  }
+}
+
+@media (max-width: 320px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .hero-portrait {
+    width: 7.5rem;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

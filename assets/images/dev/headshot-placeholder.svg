@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="200" viewBox="0 0 160 200" role="img" aria-label="Development headshot placeholder">
+  <!-- Development-only asset. Temporary stand-in, not a portrait. Replace before publication. -->
+  <rect width="160" height="200" fill="#EDEAE8" stroke="#D5DCE4" stroke-width="1"/>
+  <text x="80" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#2D3A4A">Headshot</text>
+  <text x="80" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#2D3A4A">placeholder</text>
+</svg>

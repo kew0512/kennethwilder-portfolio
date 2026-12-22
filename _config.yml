@@ -1,0 +1,16 @@
+title: Kenneth Wilder
+description: Cybersecurity and Enterprise Risk Executive
+baseurl: ""
+markdown: kramdown
+# GitHub Pages defaults to the Primer theme. Disable it so this site uses only custom layouts and CSS.
+theme: null
+exclude:
+  - AGENTS.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
+  - vendor
+  - .ruby-version
+  - "Concept 2B Portfolio.png"
+  - source-reference
