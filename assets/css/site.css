@@ -34,7 +34,7 @@
   --space-9: 4.5rem;
   --space-10: 5rem;
   --page-gutter: var(--space-3);
-  --space-section: var(--space-9);
+  --space-section: calc(var(--space-9) * 0.85);
   --space-heading: var(--space-3);
   --space-hero-title: var(--space-2);
   --space-hero-intro: var(--space-3);
@@ -115,7 +115,8 @@ summary:focus-visible {
 }
 
 .site-header,
-main {
+main,
+.site-footer {
   width: min(100% - (var(--page-gutter) * 2), var(--content-width));
   margin-inline: auto;
 }
@@ -315,7 +316,7 @@ main {
 .experience-list {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-6);
+  gap: calc(var(--space-6) * 0.9);
 }
 
 .experience-list h3 {
@@ -355,7 +356,7 @@ main {
 
 .closing {
   margin-top: var(--space-section);
-  padding-top: var(--space-6);
+  padding-top: calc(var(--space-6) * 0.85);
   border-top: 1px solid var(--color-rule);
 }
 
@@ -364,7 +365,7 @@ main {
 }
 
 .closing #contact {
-  padding-top: var(--space-6);
+  padding-top: calc(var(--space-6) * 0.85);
 }
 
 .credentials-intro {
@@ -467,7 +468,7 @@ main {
 }
 
 .narrative + .narrative {
-  margin-top: var(--space-7);
+  margin-top: calc(var(--space-7) * 0.9);
 }
 
 .narrative h2 {
@@ -484,7 +485,7 @@ main {
 }
 
 .narrative h3 {
-  margin: var(--space-4) 0 var(--space-2);
+  margin: calc(var(--space-4) * 0.9) 0 var(--space-2);
   font-family: Manrope, sans-serif;
   font-size: 1.125rem;
   font-weight: 600;
@@ -510,7 +511,7 @@ main {
 }
 
 .perspective-article + .perspective-article {
-  margin-top: var(--space-7);
+  margin-top: calc(var(--space-7) * 0.9);
 }
 
 .perspective-article h2 {
@@ -539,13 +540,57 @@ main {
   font-weight: 600;
 }
 
-.perspective-article ul {
+.perspective-article ul,
+.perspective-takeaway-list {
   margin: 0 0 var(--space-3);
   padding-left: 1.25rem;
 }
 
-.perspective-article li + li {
+.perspective-article li + li,
+.perspective-takeaway-list li + li {
   margin-top: var(--space-1);
+}
+
+.perspective-takeaway-list {
+  padding-left: 2.85rem;
+  list-style-type: decimal-leading-zero;
+}
+
+.perspective-takeaway-list li {
+  padding-left: 0.35rem;
+}
+
+.perspective-takeaway-list li::marker {
+  content: counter(list-item, decimal-leading-zero);
+  color: var(--color-sapphire);
+  font-family: Manrope, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.site-footer {
+  padding: var(--space-4) 0 var(--space-6);
+  border-top: 1px solid var(--color-rule);
+}
+
+.site-footer-name {
+  margin: 0 0 var(--space-1);
+  font-family: Manrope, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--color-navy);
+}
+
+.site-footer-role {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--color-navy);
 }
 
 @media (min-width: 721px) {
@@ -623,6 +668,7 @@ main {
     display: block;
     position: sticky;
     top: var(--space-3);
+    margin-top: calc(1.0625rem * 1.6 + var(--space-4));
     padding-left: var(--space-3);
     border-left: 1px solid var(--color-rule);
   }
@@ -631,7 +677,7 @@ main {
 @media (max-width: 720px) {
   :root {
     --page-gutter: var(--space-2);
-    --space-section: var(--space-6);
+    --space-section: calc(var(--space-6) * 0.85);
     --space-heading: var(--space-2);
     --space-hero-intro: var(--space-2);
     --space-hero-actions: var(--space-3);
@@ -640,6 +686,10 @@ main {
   main {
     padding-top: var(--space-4);
     padding-bottom: var(--space-8);
+  }
+
+  .site-footer {
+    padding-bottom: var(--space-5);
   }
 
   .hero {
@@ -676,11 +726,11 @@ main {
   }
 
   .closing {
-    padding-top: var(--space-5);
+    padding-top: calc(var(--space-5) * 0.85);
   }
 
   .closing #contact {
-    padding-top: var(--space-5);
+    padding-top: calc(var(--space-5) * 0.85);
   }
 }
 
