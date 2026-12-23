@@ -282,6 +282,17 @@ main {
   line-height: 1.3;
 }
 
+.perspective-list h4 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.perspective-list h4 a:hover,
+.perspective-list h4 a:focus-visible {
+  color: var(--color-sapphire);
+  text-decoration: underline;
+}
+
 .perspective-summary {
   margin: 0 0 var(--space-2);
   font-family: Inter, sans-serif;
@@ -387,7 +398,8 @@ main {
   margin: 0;
 }
 
-.leadership-page {
+.leadership-page,
+.perspectives-page {
   max-width: 42rem;
 }
 
@@ -399,12 +411,14 @@ main {
   margin: var(--space-6) 0 0;
 }
 
-.leadership-page h1 {
+.leadership-page h1,
+.perspectives-page h1 {
   margin: 0 0 var(--space-3);
   font-size: 2rem;
 }
 
-.leadership-intro {
+.leadership-intro,
+.perspectives-page-intro {
   margin: 0 0 var(--space-6);
   line-height: 1.65;
 }
@@ -452,6 +466,49 @@ main {
   font-weight: 600;
 }
 
+.perspective-article {
+  scroll-margin-top: var(--space-3);
+}
+
+.perspective-article + .perspective-article {
+  margin-top: var(--space-7);
+}
+
+.perspective-article h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.perspective-deck {
+  margin: 0 0 var(--space-4);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.perspective-article p {
+  margin: 0 0 var(--space-3);
+  line-height: 1.65;
+}
+
+.perspective-takeaway {
+  margin-bottom: var(--space-2);
+}
+
+.perspective-takeaway strong {
+  font-weight: 600;
+}
+
+.perspective-article ul {
+  margin: 0 0 var(--space-3);
+  padding-left: 1.25rem;
+}
+
+.perspective-article li + li {
+  margin-top: var(--space-1);
+}
+
 @media (min-width: 721px) {
   h1 {
     font-size: 3.25rem;
@@ -474,11 +531,13 @@ main {
     font-size: 1.3125rem;
   }
 
-  .leadership-page h1 {
+  .leadership-page h1,
+  .perspectives-page h1 {
     font-size: 2.25rem;
   }
 
-  .narrative h2 {
+  .narrative h2,
+  .perspective-article h2 {
     font-size: 1.625rem;
   }
 
