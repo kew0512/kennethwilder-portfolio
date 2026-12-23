@@ -1,0 +1,10 @@
+{% if page.rail_items %}
+<nav class="editorial-rail" aria-labelledby="on-this-page-heading">
+  <p class="editorial-rail-heading" id="on-this-page-heading">On this page</p>
+  <ul>
+    {% for item in page.rail_items %}
+    <li><a href="#{{ item.id }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
