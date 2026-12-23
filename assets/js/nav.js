@@ -3,12 +3,22 @@
   if (!nav) return;
 
   var desktop = window.matchMedia("(min-width: 721px)");
+  var summary = nav.querySelector("summary");
 
   function syncNav() {
     nav.open = desktop.matches;
   }
 
+  function onKeydown(event) {
+    if (event.key !== "Escape") return;
+    if (desktop.matches || !nav.open) return;
+
+    nav.open = false;
+    if (summary) summary.focus();
+  }
+
   syncNav();
+  document.addEventListener("keydown", onKeydown);
   if (desktop.addEventListener) {
     desktop.addEventListener("change", syncNav);
   } else if (desktop.addListener) {
