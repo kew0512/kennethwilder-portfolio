@@ -1,0 +1,9 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+Concept 2B Portfolio.png
+/source-reference/
+# macOS metadata
+.DS_Store
