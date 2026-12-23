@@ -17,7 +17,14 @@
     if (summary) summary.focus();
   }
 
+  function onNavClick(event) {
+    var link = event.target.closest("a");
+    if (!link || desktop.matches || !nav.open) return;
+    nav.open = false;
+  }
+
   syncNav();
+  nav.addEventListener("click", onNavClick);
   document.addEventListener("keydown", onKeydown);
   if (desktop.addEventListener) {
     desktop.addEventListener("change", syncNav);
