@@ -316,6 +316,17 @@ main {
   line-height: 1.3;
 }
 
+.experience-list h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.experience-list h3 a:hover,
+.experience-list h3 a:focus-visible {
+  color: var(--color-sapphire);
+  text-decoration: underline;
+}
+
 .experience-summary {
   margin: 0 0 var(--space-3);
   font-family: Inter, sans-serif;
@@ -376,6 +387,71 @@ main {
   margin: 0;
 }
 
+.leadership-page {
+  max-width: 42rem;
+}
+
+.page-back {
+  margin: 0 0 var(--space-4);
+}
+
+.page-back-end {
+  margin: var(--space-6) 0 0;
+}
+
+.leadership-page h1 {
+  margin: 0 0 var(--space-3);
+  font-size: 2rem;
+}
+
+.leadership-intro {
+  margin: 0 0 var(--space-6);
+  line-height: 1.65;
+}
+
+.narrative {
+  scroll-margin-top: var(--space-3);
+}
+
+.narrative + .narrative {
+  margin-top: var(--space-7);
+}
+
+.narrative h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.narrative-deck {
+  margin: 0 0 var(--space-4);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.narrative h3 {
+  margin: var(--space-4) 0 var(--space-2);
+  font-family: Manrope, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+
+.narrative p {
+  margin: 0 0 var(--space-3);
+  line-height: 1.65;
+}
+
+.narrative-subhead {
+  margin-bottom: var(--space-1);
+}
+
+.narrative-subhead strong {
+  font-weight: 600;
+}
+
 @media (min-width: 721px) {
   h1 {
     font-size: 3.25rem;
@@ -396,6 +472,14 @@ main {
 
   .experience-list h3 {
     font-size: 1.3125rem;
+  }
+
+  .leadership-page h1 {
+    font-size: 2.25rem;
+  }
+
+  .narrative h2 {
+    font-size: 1.625rem;
   }
 
   .site-nav {
