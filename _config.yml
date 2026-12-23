@@ -14,3 +14,4 @@ exclude:
   - .ruby-version
   - "Concept 2B Portfolio.png"
   - source-reference
+  - assets/images/dev
