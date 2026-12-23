@@ -2,7 +2,7 @@
   var nav = document.querySelector(".site-nav");
   if (!nav) return;
 
-  var desktop = window.matchMedia("(min-width: 721px)");
+  var desktop = window.matchMedia("(min-width: 900px)");
   var summary = nav.querySelector("summary");
 
   function syncNav() {
